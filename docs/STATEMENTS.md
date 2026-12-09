@@ -6,7 +6,7 @@ Lean 4 headline audit term, statement definition, and exact literature hypothese
 
 All 32 terms in [`scripts/AuditAll.lean`](../scripts/AuditAll.lean) depend only on Lean's three
 standard axioms (`propext`, `Classical.choice`, `Quot.sound`), contain no `sorry`, and assume no
-statement of Lü–Wang–Wu `[LWW]` or Pan–Ding `[PD]`.
+statement of Lü–Wang–Wu `[LWW]` or OpenAI `[PD]`.
 
 ## Headline results
 

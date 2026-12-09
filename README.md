@@ -1,5 +1,7 @@
 # Two-point Chowla and multiplicative functions at shifted primes (Lean 4)
 
+[![Lean Build & Axiom Audit](https://github.com/scottdhughes/chowla-shifted-primes-lean/actions/workflows/ci.yml/badge.svg)](https://github.com/scottdhughes/chowla-shifted-primes-lean/actions/workflows/ci.yml)
+
 Lean 4 formalization of the main theorems, proposition, and corollaries of the paper
 *Two-point Chowla and multiplicative functions at shifted primes* by Scott D. Hughes.
 
@@ -9,7 +11,7 @@ Mathlib and proved with no axioms beyond Lean's three standard ones (`propext`, 
 `Quot.sound`). Each formal statement is the printed one, with the conventions of Section 1 written
 out, or implies it.
 
-The proofs assume no statement of Lü–Wang–Wu `[LWW]` or Pan–Ding `[PD]`. The only unproved
+The proofs assume no statement of Lü–Wang–Wu `[LWW]` or OpenAI `[PD]`. The only unproved
 mathematical statements taken as hypotheses are the eight published literature inputs tabulated
 below (and none for Proposition 4). Every other theorem quoted in the paper—including the
 Bombieri–Vinogradov theorem, Selberg's sieve, and the fundamental lemma of sieve theory—is proved

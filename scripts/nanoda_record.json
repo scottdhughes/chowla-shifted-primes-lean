@@ -1,0 +1,94 @@
+{
+  "repository": "https://github.com/scottdhughes/chowla-shifted-primes-lean",
+  "source_code_commit": "28ea3aa5158a55520946b1fee0b41584eee14483",
+  "module": "ChowlaShiftedPrimes",
+  "decls": [
+    "AuditNoShiuFinal.mobBody",
+    "AuditNoShiuFinal.chowBody",
+    "AuditNoShiuFinal.twoLam",
+    "AuditNoShiuFinal.twoMu",
+    "AuditNoShiuFinal.twoSignLam",
+    "AuditNoShiuFinal.twoSignMu",
+    "AuditNoShiuFinal.parMuPi",
+    "AuditNoShiuFinal.parLamPi",
+    "AuditNoShiuFinal.lww",
+    "AuditOpenItems.thm_cofactor_joint",
+    "AuditOpenItems.thm_low_joint",
+    "AuditNoShiuFinal.body1",
+    "AuditCramerFinal.cramerBody",
+    "AuditSharp.body1",
+    "AuditOpenItems.prop_sharp_log",
+    "AuditOpenItems.prop_sharp_log_B0",
+    "AuditOpenItems.cram_sharp_log",
+    "AuditOpenItems.cramer_and_sharp_range",
+    "AuditWMobFinal.wMobBody",
+    "AuditWMobFinal.divMobBody",
+    "AuditWCramFinal.wCramBody",
+    "AuditWCramFinal.divCramBody",
+    "FinalTitch.titchBody",
+    "FinalSqEval.corSquares",
+    "AuditPar2.body",
+    "AuditParFinal.add",
+    "AuditModuli.moduliBody",
+    "AuditModuli2.body",
+    "AuditModuliLow.body",
+    "AuditOmFinal.finalBody",
+    "AuditOmFinal.finalPiBody",
+    "AuditOmFinal.romegaBody"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean4export": {
+    "repository": "https://github.com/leanprover/lean4export",
+    "source_tag": "v4.35.0",
+    "source_rev": "5a9a355dc6c5fd82b69058d433e2ae2e8dfbf8fe",
+    "toolchain": "leanprover/lean4:v4.35.0"
+  },
+  "nanoda": {
+    "repository": "https://github.com/ammkrn/nanoda_lib",
+    "version": "nanoda_bin 0.4.24",
+    "source_rev": "f67473ba5f9397266f89c7852082c9c914b5d219"
+  },
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axioms_in_export": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "native_decide_axioms_admitted": [],
+  "offending_axioms": [],
+  "export": {
+    "format": "ndjson",
+    "bytes": 1093498084,
+    "sha256": "a63399476e52d6ff4da7e23560b6773443ec3e2b8add9b700a258361664b7591",
+    "exporter_exit": 0,
+    "missing_names": []
+  },
+  "nanoda_config": {
+    "use_stdin": false,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "num_threads": 1,
+    "unknown_pp_declar_hard_error": true,
+    "pp_to_stdout": true,
+    "print_success_message": true,
+    "print_axioms": true
+  },
+  "nanoda_exit": 0,
+  "checked": 99132,
+  "accepted": true,
+  "verdict": "PASS",
+  "seconds": 64.17,
+  "utc": "2026-12-09T20:41:40Z"
+}

@@ -52,12 +52,16 @@ in Lean or avoided (for instance, Shiu's theorem is not used).
 - `scripts/AuditAll.lean` — standalone probe checking the elaborated signatures and `#print axioms`
   of all 32 headline audit terms; recorded output is in `scripts/AuditAll.out`.
 - `scripts/check_audit.py` — mechanical verifier (Python 3 standard library only) checking module
-  completeness, absence of `sorry`/`admit`/`axiom`/`native_decide`/`unsafe` in Lean code, standard
-  axioms, and exact literature hypotheses.
+  completeness, absence of `sorry`/`admit`/`axiom`/`native_decide`/`unsafe` and diagnostic commands
+  in Lean code, standard axioms, and exact literature hypotheses.
+- `scripts/run_nanoda.sh`, `scripts/nanoda_record.json`, `scripts/nanoda.log` — reproducible
+  independent-kernel replay script, run metadata (export SHA-256, pinned commits), and verbatim
+  `nanoda_bin 0.4.24` transcript (documented in [`docs/NANODA-REPLAY.md`](docs/NANODA-REPLAY.md)).
 - `docs/STATEMENTS.md` — full table of statements, definitions, literature hypotheses, and route
   notes.
 - `docs/ERRATA-AND-DEVIATIONS.md` — summary counts and record of statement fidelity and route
   deviations.
+- `docs/NANODA-REPLAY.md` — reproducible independent second-kernel replay record.
 
 ## Building and verifying
 
@@ -80,7 +84,10 @@ python3 scripts/check_audit.py
 All 32 headline audit terms have also been replayed in a single run of a second, independent kernel
 ([`nanoda_lib`](https://github.com/ammkrn/nanoda_lib) / `nanoda_bin 0.4.24` via
 `lean4export v4.35.0`: `99,132` declarations checked with no errors), checking only the three
-standard axioms `propext`, `Quot.sound`, and `Classical.choice`.
+standard axioms `propext`, `Quot.sound`, and `Classical.choice`. The exact command, pinned tool
+revisions, exported NDJSON SHA-256, and verbatim checker transcript are archived in
+[`docs/NANODA-REPLAY.md`](docs/NANODA-REPLAY.md) (with [`scripts/run_nanoda.sh`](scripts/run_nanoda.sh),
+[`scripts/nanoda_record.json`](scripts/nanoda_record.json), and [`scripts/nanoda.log`](scripts/nanoda.log)).
 
 ## Errata and deviations
 

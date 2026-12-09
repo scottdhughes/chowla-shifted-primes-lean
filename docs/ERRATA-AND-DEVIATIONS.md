@@ -28,7 +28,10 @@ omission of terms at nonpositive integer arguments) or strictly implies it.
    proved inside this repository (`vendor/bv_goldbach/`, `src/SS4*.lean`, `src/FundLemma*.lean`).
 3. **Proof-text scope:** The Lean kernels certify the formal statements under the eight named
    literature hypotheses in [`docs/STATEMENTS.md`](STATEMENTS.md); the prose proofs of the paper
-   were not themselves translated line by line.
+   were not themselves translated line by line. (One minor single-point convention note: in
+   `SqEvalDefs.lean` for Corollary 8, $p + \nu = 0$ can be counted as $0^2 + 0^2$ when $-\nu$ is
+   prime, whereas the paper omits nonpositive arguments; for fixed $\nu$ this changes the count by
+   at most $1$, which is absorbed by the stated asymptotic error term.)
 
 ## Cited literature hypotheses (0 errata, 1 explicit-range clarification)
 

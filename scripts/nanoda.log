@@ -1,0 +1,227 @@
+theorem AuditNoShiuFinal.mobBody (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Mob.MobBody :=
+  _
+
+theorem AuditNoShiuFinal.chowBody (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Mob.ChowBody :=
+  _
+
+theorem AuditNoShiuFinal.twoLam (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Two.PairBody Two.lam :=
+  _
+
+theorem AuditNoShiuFinal.twoMu (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Two.PairBody Two.mu :=
+  _
+
+theorem AuditNoShiuFinal.twoSignLam (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Two.SignLamBody :=
+  _
+
+theorem AuditNoShiuFinal.twoSignMu (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (a._@._internal._hyg.0 : ArcsMS.SWIK) :
+  Two.SignMuBody :=
+  _
+
+theorem AuditNoShiuFinal.parMuPi (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Par.ParPiBody Par.mu :=
+  _
+
+theorem AuditNoShiuFinal.parLamPi (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Par.ParPiBody Par.lam :=
+  _
+
+theorem AuditNoShiuFinal.lww (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz) (hs : ArcsMS.SWIK) :
+  forall (ε : Real),
+  LT.lt (OfNat.ofNat 0) ε → Exists
+    (fun (x0 : Real) =>
+    forall (x : Real),
+    LE.le x0 x → LE.le
+      (Norm.norm
+        (Finset.sum (Finset.filter Nat.Prime (Finset.Icc (OfNat.ofNat 1) (Nat.floor x)))
+          (fun (p : Nat) => Mob.atInt Par.mu (HAdd.hAdd (Nat.cast p) (OfNat.ofNat 2)))))
+      (HMul.hMul ε (Nat.cast (Nat.primeCounting (Nat.floor x))))) :=
+  _
+
+theorem AuditOpenItems.thm_cofactor_joint (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  JointThmCof.JointStdBody :=
+  _
+
+theorem AuditOpenItems.thm_low_joint (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  JointThmCof.JointLowBody :=
+  _
+
+theorem AuditNoShiuFinal.body1 (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  ThmCof.Body1 :=
+  _
+
+theorem AuditCramerFinal.cramerBody (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Cramer.CramerBody :=
+  _
+
+theorem AuditSharp.body1 : Sharp.Body1 := _
+
+theorem AuditOpenItems.prop_sharp_log : SharpLogMain.Body2Log := _
+
+theorem AuditOpenItems.prop_sharp_log_B0 (B0 : Real) (hB0 : LT.lt (OfNat.ofNat 0) B0) :
+  forall (ν : Int),
+  Ne ν (OfNat.ofNat 0) → Exists
+    (fun (c : Real) =>
+    Exists
+      (fun (x0 : Real) =>
+      And (LT.lt (OfNat.ofNat 0) c)
+        (forall (x : Real),
+        LE.le x0 x → (forall (w : Real),
+        LE.le (HPow.hPow (Real.log x) B0) w → LE.le w
+            (Real.exp (HPow.hPow (Real.log x) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)))) →
+        Exists
+          (fun (f : Nat → Complex) =>
+          And (Mob.MultD f)
+            (And (forall (n : Nat), Or (Eq (f n) (OfNat.ofNat 1)) (Eq (f n) (Neg.neg (OfNat.ofNat 1))))
+              (LE.le (HDiv.hDiv (HMul.hMul (HMul.hMul c x) (Real.log (Real.log x))) (Real.log x))
+                (Norm.norm (OwnerSharpBridge.cramExpr f w ν x))))))))) :=
+  _
+
+theorem AuditOpenItems.cram_sharp_log (B0 : Real) (ν : Int) (hν : Ne ν (OfNat.ofNat 0)) :
+  Not
+    (forall (ε : Real),
+    LT.lt (OfNat.ofNat 0) ε → Exists
+      (fun (x0 : Real) =>
+      forall (x : Real),
+      LE.le x0 x → (forall (f : Nat → Complex) (w : Real),
+      Mob.MultD f → LE.le (HPow.hPow (Real.log x) B0) w → LE.le w
+          (Real.exp (HPow.hPow (Real.log x) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)))) →
+      LE.le (Norm.norm (OwnerSharpBridge.cramExpr f w ν x))
+        (HDiv.hDiv (HMul.hMul (HMul.hMul ε x) (Real.log (Real.log x))) (Real.log x))))) :=
+  _
+
+theorem AuditOpenItems.cramer_and_sharp_range (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Exists
+    (fun (B0 : Real) =>
+    And (LE.le (OfNat.ofNat 1) B0)
+      (And
+        (forall (η : Real),
+        LT.lt (OfNat.ofNat 0) η → LT.lt η (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)) → (forall (fa : Nat),
+        LE.le (OfNat.ofNat 1) fa → (forall (ν : Int),
+        Ne ν (OfNat.ofNat 0) → Exists
+          (fun (C : Real) =>
+          Exists
+            (fun (x0 : Real) =>
+            forall (x : Real),
+            LE.le x0 x → (forall (f : Nat → Complex),
+            Mob.MultD f → (forall (w : Real),
+            LE.le (HPow.hPow (Real.log x) B0) w → LE.le w
+                (Real.exp (HPow.hPow (Real.log x) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)))) →
+            LE.le
+              (Norm.norm
+                (HSub.hSub
+                  (Finset.sum (Finset.filter Nat.Prime (Finset.Icc (OfNat.ofNat 1) (Nat.floor x)))
+                    (fun (p : Nat) =>
+                    HMul.hMul (Complex.ofReal (Real.log (Nat.cast p)))
+                      (Mob.atInt f (HAdd.hAdd (HMul.hMul (Nat.cast fa) (Nat.cast p)) ν))))
+                  (Finset.sum (Finset.Icc (OfNat.ofNat 1) (Nat.floor x))
+                    (fun (n : Nat) =>
+                    HMul.hMul (Complex.ofReal (Cof2.Lw w n))
+                      (Mob.atInt f (HAdd.hAdd (HMul.hMul (Nat.cast fa) (Nat.cast n)) ν))))))
+              (HMul.hMul (HMul.hMul C x)
+                (HPow.hPow (Real.log x) (HAdd.hAdd (Neg.neg (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2))) η))))))))))
+        (forall (ν : Int),
+        Ne ν (OfNat.ofNat 0) → Exists
+          (fun (c : Real) =>
+          Exists
+            (fun (x0 : Real) =>
+            And (LT.lt (OfNat.ofNat 0) c)
+              (forall (x : Real),
+              LE.le x0 x → (forall (w : Real),
+              LE.le (HPow.hPow (Real.log x) B0) w → LE.le w
+                  (Real.exp (HPow.hPow (Real.log x) (HDiv.hDiv (OfNat.ofNat 1) (OfNat.ofNat 2)))) →
+              Exists
+                (fun (f : Nat → Complex) =>
+                And (Mob.MultD f)
+                  (And (forall (n : Nat), Or (Eq (f n) (OfNat.ofNat 1)) (Eq (f n) (Neg.neg (OfNat.ofNat 1))))
+                    (LE.le (HDiv.hDiv (HMul.hMul (HMul.hMul c x) (Real.log (Real.log x))) (Real.log x))
+                      (Norm.norm (OwnerSharpBridge.cramExpr f w ν x)))))))))))) :=
+  _
+
+theorem AuditWMobFinal.wMobBody (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) (hP : Trunc.Pollack11) :
+  Weighted.WMobBody :=
+  _
+
+theorem AuditWMobFinal.divMobBody (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) (hP : Trunc.Pollack11) :
+  Weighted.DivMobBody :=
+  _
+
+theorem AuditWCramFinal.wCramBody (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) (hP : Trunc.Pollack11) :
+  Weighted.WCramBody :=
+  _
+
+theorem AuditWCramFinal.divCramBody (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) (hP : Trunc.Pollack11) :
+  Weighted.DivCramBody :=
+  _
+
+theorem FinalTitch.titchBody (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz) (hs : ArcsMS.SWIK)
+  (hP : Trunc.Pollack11) :
+  Titch.TitchBody :=
+  _
+
+theorem FinalSqEval.corSquares (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz) (hs : ArcsMS.SWIK)
+  (hp : Trunc.Pollack11) (a._@._internal._hyg.0 : SqEval.LandauShanks) :
+  SqEval.SqEvalBody :=
+  _
+
+theorem AuditPar2.body (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz) (hs : ArcsMS.SWIK) :
+  Par2.Body :=
+  _
+
+theorem AuditParFinal.add (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz) (hs : ArcsMS.SWIK) :
+  Exists (fun (B0 : Real) => And (Par.CramerAt B0) (Par.AddAt B0)) :=
+  _
+
+theorem AuditModuli.moduliBody (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz)
+  (hs : ArcsMS.SWIK) :
+  Moduli.ModuliBody :=
+  _
+
+theorem AuditModuli2.body (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz) (hs : ArcsMS.SWIK) :
+  Moduli2.Body :=
+  _
+
+theorem AuditModuliLow.body (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz) (hs : ArcsMS.SWIK) :
+  ModuliLow.Body :=
+  _
+
+theorem AuditOmFinal.finalBody (hP : Trunc.Pollack11) (hMV : OmegaSD.MV717) (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF)
+  (hf : ArcsMS.FordHurwitz) (hs : ArcsMS.SWIK) :
+  OmFinal.FinalBody :=
+  _
+
+theorem AuditOmFinal.finalPiBody (hPNT : OmFinal.PNT) (hP : Trunc.Pollack11) (hMV : OmegaSD.MV717)
+  (hF : ArcsZS.FordZeta) (hk : ArcsMS.KhaleZF) (hf : ArcsMS.FordHurwitz) (hs : ArcsMS.SWIK) :
+  OmFinal.FinalPiBody :=
+  _
+
+theorem AuditOmFinal.romegaBody (a._@._internal._hyg.0 : Trunc.Pollack11) : OmFinal.RomegaBody := _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 99132 declarations with no errors

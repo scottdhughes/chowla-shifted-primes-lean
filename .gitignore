@@ -1,0 +1,5 @@
+/.lake/
+/vendor/bv_goldbach/.lake/
+/__pycache__/
+scripts/__pycache__/
+.DS_Store

@@ -1,0 +1,147 @@
+AuditNoShiuFinal.mobBody : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Mob.MobBody
+'AuditNoShiuFinal.mobBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditNoShiuFinal.chowBody : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Mob.ChowBody
+'AuditNoShiuFinal.chowBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditNoShiuFinal.twoLam : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Two.PairBody Two.lam
+'AuditNoShiuFinal.twoLam' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditNoShiuFinal.twoMu : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Two.PairBody Two.mu
+'AuditNoShiuFinal.twoMu' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditNoShiuFinal.twoSignLam : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Two.SignLamBody
+'AuditNoShiuFinal.twoSignLam' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditNoShiuFinal.twoSignMu : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Two.SignMuBody
+'AuditNoShiuFinal.twoSignMu' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditNoShiuFinal.parMuPi : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Par.ParPiBody Par.mu
+'AuditNoShiuFinal.parMuPi' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditNoShiuFinal.parLamPi : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Par.ParPiBody Par.lam
+'AuditNoShiuFinal.parLamPi' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditNoShiuFinal.lww : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF →
+    ArcsMS.FordHurwitz →
+      ArcsMS.SWIK →
+        ∀ (ε : ℝ),
+          0 < ε →
+            ∃ x0,
+              ∀ (x : ℝ),
+                x0 ≤ x → ‖∑ p ∈ Finset.Icc 1 ⌊x⌋₊ with Nat.Prime p, Mob.atInt Par.mu (↑p + 2)‖ ≤ ε * ↑⌊x⌋₊.primeCounting
+'AuditNoShiuFinal.lww' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditOpenItems.thm_cofactor_joint : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → JointThmCof.JointStdBody
+'AuditOpenItems.thm_cofactor_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditOpenItems.thm_low_joint : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → JointThmCof.JointLowBody
+'AuditOpenItems.thm_low_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditNoShiuFinal.body1 : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → ThmCof.Body1
+'AuditNoShiuFinal.body1' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditCramerFinal.cramerBody : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Cramer.CramerBody
+'AuditCramerFinal.cramerBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditSharp.body1 : Sharp.Body1
+'AuditSharp.body1' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditOpenItems.prop_sharp_log : SharpLogMain.Body2Log
+'AuditOpenItems.prop_sharp_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditOpenItems.prop_sharp_log_B0 : ∀ (B0 : ℝ),
+  0 < B0 →
+    ∀ (ν : ℤ),
+      ν ≠ 0 →
+        ∃ c x0,
+          0 < c ∧
+            ∀ (x : ℝ),
+              x0 ≤ x →
+                ∀ (w : ℝ),
+                  Real.log x ^ B0 ≤ w →
+                    w ≤ Real.exp (Real.log x ^ (1 / 2)) →
+                      ∃ f,
+                        Mob.MultD f ∧
+                          (∀ (n : ℕ), f n = 1 ∨ f n = -1) ∧
+                            c * x * Real.log (Real.log x) / Real.log x ≤ ‖OwnerSharpBridge.cramExpr f w ν x‖
+'AuditOpenItems.prop_sharp_log_B0' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditOpenItems.cram_sharp_log : ∀ (B0 : ℝ) (ν : ℤ),
+  ν ≠ 0 →
+    ¬∀ (ε : ℝ),
+        0 < ε →
+          ∃ x0,
+            ∀ (x : ℝ),
+              x0 ≤ x →
+                ∀ (f : ℕ → ℂ) (w : ℝ),
+                  Mob.MultD f →
+                    Real.log x ^ B0 ≤ w →
+                      w ≤ Real.exp (Real.log x ^ (1 / 2)) →
+                        ‖OwnerSharpBridge.cramExpr f w ν x‖ ≤ ε * x * Real.log (Real.log x) / Real.log x
+'AuditOpenItems.cram_sharp_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditOpenItems.cramer_and_sharp_range : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF →
+    ArcsMS.FordHurwitz →
+      ArcsMS.SWIK →
+        ∃ B0,
+          1 ≤ B0 ∧
+            (∀ (η : ℝ),
+                0 < η →
+                  η < 1 / 2 →
+                    ∀ (fa : ℕ),
+                      1 ≤ fa →
+                        ∀ (ν : ℤ),
+                          ν ≠ 0 →
+                            ∃ C x0,
+                              ∀ (x : ℝ),
+                                x0 ≤ x →
+                                  ∀ (f : ℕ → ℂ),
+                                    Mob.MultD f →
+                                      ∀ (w : ℝ),
+                                        Real.log x ^ B0 ≤ w →
+                                          w ≤ Real.exp (Real.log x ^ (1 / 2)) →
+                                            ‖∑ p ∈ Finset.Icc 1 ⌊x⌋₊ with Nat.Prime p,
+                                                    ↑(Real.log ↑p) * Mob.atInt f (↑fa * ↑p + ν) -
+                                                  ∑ n ∈ Finset.Icc 1 ⌊x⌋₊,
+                                                    ↑(Cof2.Lw w n) * Mob.atInt f (↑fa * ↑n + ν)‖ ≤
+                                              C * x * Real.log x ^ (-(1 / 2) + η)) ∧
+              ∀ (ν : ℤ),
+                ν ≠ 0 →
+                  ∃ c x0,
+                    0 < c ∧
+                      ∀ (x : ℝ),
+                        x0 ≤ x →
+                          ∀ (w : ℝ),
+                            Real.log x ^ B0 ≤ w →
+                              w ≤ Real.exp (Real.log x ^ (1 / 2)) →
+                                ∃ f,
+                                  Mob.MultD f ∧
+                                    (∀ (n : ℕ), f n = 1 ∨ f n = -1) ∧
+                                      c * x * Real.log (Real.log x) / Real.log x ≤ ‖OwnerSharpBridge.cramExpr f w ν x‖
+'AuditOpenItems.cramer_and_sharp_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditWMobFinal.wMobBody : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Trunc.Pollack11 → Weighted.WMobBody
+'AuditWMobFinal.wMobBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditWMobFinal.divMobBody : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Trunc.Pollack11 → Weighted.DivMobBody
+'AuditWMobFinal.divMobBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditWCramFinal.wCramBody : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Trunc.Pollack11 → Weighted.WCramBody
+'AuditWCramFinal.wCramBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditWCramFinal.divCramBody : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Trunc.Pollack11 → Weighted.DivCramBody
+'AuditWCramFinal.divCramBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+FinalTitch.titchBody : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Trunc.Pollack11 → Titch.TitchBody
+'FinalTitch.titchBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+FinalSqEval.corSquares : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Trunc.Pollack11 → SqEval.LandauShanks → SqEval.SqEvalBody
+'FinalSqEval.corSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditPar2.body : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Par2.Body
+'AuditPar2.body' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditParFinal.add : ArcsZS.FordZeta →
+  ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → ∃ B0, Par.CramerAt B0 ∧ Par.AddAt B0
+'AuditParFinal.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditModuli.moduliBody : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Moduli.ModuliBody
+'AuditModuli.moduliBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditModuli2.body : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → Moduli2.Body
+'AuditModuli2.body' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditModuliLow.body : ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → ModuliLow.Body
+'AuditModuliLow.body' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditOmFinal.finalBody : Trunc.Pollack11 →
+  OmegaSD.MV717 → ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → OmFinal.FinalBody
+'AuditOmFinal.finalBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditOmFinal.finalPiBody : OmFinal.PNT →
+  Trunc.Pollack11 →
+    OmegaSD.MV717 → ArcsZS.FordZeta → ArcsMS.KhaleZF → ArcsMS.FordHurwitz → ArcsMS.SWIK → OmFinal.FinalPiBody
+'AuditOmFinal.finalPiBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+AuditOmFinal.romegaBody : Trunc.Pollack11 → OmFinal.RomegaBody
+'AuditOmFinal.romegaBody' depends on axioms: [propext, Classical.choice, Quot.sound]
